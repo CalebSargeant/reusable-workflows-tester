@@ -2,6 +2,29 @@
 
 <!-- version list -->
 
+## v1.2.1 (2026-12-14)
+
+### Bug Fixes
+
+- **docker**: Run the test image as an unprivileged user
+  ([#31](https://github.com/CalebSargeant/reusable-workflows-tester/pull/31),
+  [`ebe9d56`](https://github.com/CalebSargeant/reusable-workflows-tester/commit/ebe9d565f24e0df104ab2bd58fac20da08061fa4))
+
+### Chores
+
+- **deps**: Bump reusable workflows to v1.16.0 and github-script to v9
+  ([#31](https://github.com/CalebSargeant/reusable-workflows-tester/pull/31),
+  [`ebe9d56`](https://github.com/CalebSargeant/reusable-workflows-tester/commit/ebe9d565f24e0df104ab2bd58fac20da08061fa4))
+
+- **deps**: Bump reusable workflows to v1.16.1, github-script to v9 and python to 3.15
+  ([#31](https://github.com/CalebSargeant/reusable-workflows-tester/pull/31),
+  [`ebe9d56`](https://github.com/CalebSargeant/reusable-workflows-tester/commit/ebe9d565f24e0df104ab2bd58fac20da08061fa4))
+
+- **deps**: Move reusable workflows to v1.16.1 and python to 3.15-slim
+  ([#31](https://github.com/CalebSargeant/reusable-workflows-tester/pull/31),
+  [`ebe9d56`](https://github.com/CalebSargeant/reusable-workflows-tester/commit/ebe9d565f24e0df104ab2bd58fac20da08061fa4))
+
+
 ## v1.2.0 (2026-02-16)
 
 ### Bug Fixes
